@@ -1,6 +1,6 @@
 # Beehive Game 🐝
 
-**لعبة خلية النحل** — an educational Arabic math game for practicing addition and its properties.
+**لعبة خلية النحل** — an educational Arabic math game for practicing addition properties.
 
 Students help Nahool the bee collect honey: each correct answer sends the bee to fill one cell of the honeycomb, until the whole comb is full.
 
@@ -27,9 +27,10 @@ Students help Nahool the bee collect honey: each correct answer sends the bee to
 
 ## Screenshot 📲
 
-<img width="800" height="450" alt="Start screen" src="screenshots/start.jpg" />
+<img width="1792" height="970" alt="image" src="https://github.com/user-attachments/assets/31cc1ac2-760f-4de7-8eed-b61af3ae0ddb" />
 
-<img width="800" height="450" alt="Question screen" src="screenshots/question.jpg" />
+<img width="1792" height="979" alt="image" src="https://github.com/user-attachments/assets/c950f8d2-e476-4845-acc0-703a440f9319" />
+
 
 ## Tech💻
 
